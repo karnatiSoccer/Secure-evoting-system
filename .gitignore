@@ -1,0 +1,22 @@
+# Environment variables - never commit secrets
+.env
+.env.*
+
+# Node dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
+# Logs
+*.log
+out.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Hardhat cache/artifacts (optional - remove if you want to commit these)
+# blockchain/cache/
+# blockchain/artifacts/

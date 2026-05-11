@@ -1,0 +1,34 @@
+Secure National E ‑Voting System Using Blockchain and AI  
+ 
+The increasing demand for secure, transparent, and efficient election systems has exposed the 
+limitations of traditional paper ‑based voting and existing electronic voting methods. 
+Conventional voting processes are time ‑consuming, expensive, and prone to hu man errors, while 
+centralized e ‑voting systems face serious challenges such as security vulnerabilities, lack of 
+transparency, and susceptibility to cyberattacks and vote manipulation. These issues reduce 
+public trust and hinder the adoption of digital vot ing at a national level. Therefore, there is a 
+strong need for a reliable digital voting solution that ensures vote integrity, voter anonymity, 
+fraud prevention, and fast result processing while maintaining democratic fairness.  
+This project proposes a National E ‑Voting Application using Blockchain and Artificial Intelligence 
+(AI) to address these challenges. Blockchain technology is used to store votes in an immutable 
+and decentralized ledger through smart contracts, ensuring tha t votes cannot be altered once 
+cast. Smart contracts automatically enforce election rules such as voter eligibility, 
+one‑vote‑per‑voter constraints, and election time control. An AI ‑based fraud detection module 
+continuously analyses  voting behaviour  and me tadata to detect suspicious activities in real time. 
+The system follows a layered architecture consisting of a secure frontend, Node.js backend, 
+blockchain network, AI/ML layer, and relational database, thereby improving election security, 
+transparency, sc alability, and voter confidence.  
+ 
+Technology Stack  
+• Frontend:  React,  HTML, CSS, JavaScript  
+• Backend:  Node.js,  Express,  FastAPI  
+• Blockchain Platform:  Ethereum  
+• Smart Contracts:  Solidity  
+• AI & Machine Learning:  Python, Scikit -learn, TensorFlow  
+• Database:  PostgreSQL,  MongoDB  
+• Security:  AES and RSA encryption, SHA -256 hashing, JWT authentication  
+• Deployment & Tools:  Docker, Git, GitHub.  
+ 
+Guided By:        Team Members :  
+Dr K Suresh Babu       1)K. Soccer  (23011A0524)  
+  (Professor of CSE)        2)M. Tharun Tej (23011A0523)  
+3) U. RajyaVardhan (23011A0536)  

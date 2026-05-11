@@ -1,0 +1,6 @@
+Auth URLs
+RequestMethodURLRegister VoterPOSThttp://localhost:3001/api/auth/registerRegister AdminPOSThttp://localhost:3001/api/auth/registerLogin VoterPOSThttp://localhost:3001/api/auth/loginLogin AdminPOSThttp://localhost:3001/api/auth/loginGet MeGEThttp://localhost:3001/api/auth/me
+Election URLs
+RequestMethodURLGet All ElectionsGEThttp://localhost:3001/api/electionsGet Election By IDGEThttp://localhost:3001/api/elections/ELECTION_IDCreate ElectionPOSThttp://localhost:3001/api/electionsUpdate ElectionPUThttp://localhost:3001/api/elections/ELECTION_IDDelete ElectionDELETEhttp://localhost:3001/api/elections/ELECTION_IDRegister For ElectionPOSThttp://localhost:3001/api/elections/ELECTION_ID/register
+Candidate URLs
+RequestMethodURLGet CandidatesGEThttp://localhost:3001/api/elections/ELECTION_ID/candidatesAdd CandidatePOSThttp://localhost:3001/api/elections/ELECTION_ID/candidatesDelete CandidateDELETEhttp://localhost:3001/api/elections/ELECTION_ID/candidates/CANDIDATE_ID
